@@ -10440,12 +10440,14 @@
 "e": "07:40",
 "z": "America/New_York",
 "p": "Zoom",
-"ph": false,
+"ph": true,
 "l": "English",
 "g": [
 "Meditation"
 ],
-"zid": "86895447616"
+"zid": "86895447616",
+"tel": "+1 669 900 6833",
+"code": "Meeting ID 86895447616#"
 },
 {
 "f": "UA",
@@ -11374,6 +11376,21 @@
 },
 {
 "f": "UA",
+"n": "STRENGTH & HOPE IN RECOVERY",
+"d": [
+1
+],
+"t": "03:00",
+"e": "03:45",
+"z": "America/New_York",
+"p": "Zoom",
+"ph": false,
+"l": "English",
+"g": [],
+"zid": "87573105140"
+},
+{
+"f": "UA",
 "n": "SUBA Madrid",
 "d": [
 0,
@@ -11615,6 +11632,38 @@
 },
 {
 "f": "UA",
+"n": "UA ADULT CHILD",
+"d": [
+1
+],
+"t": "12:00",
+"e": "13:00",
+"z": "America/New_York",
+"p": "Zoom",
+"ph": false,
+"l": "English",
+"g": [],
+"zid": "82467330602"
+},
+{
+"f": "UA",
+"n": "UA BIG BOOK STUDY",
+"d": [
+2
+],
+"t": "02:45",
+"e": "03:45",
+"z": "America/New_York",
+"p": "Zoom",
+"ph": false,
+"l": "English",
+"g": [
+"Literature"
+],
+"zid": "5571467954"
+},
+{
+"f": "UA",
 "n": "UA Creator (Russian)",
 "d": [
 0,
@@ -11690,6 +11739,21 @@
 },
 {
 "f": "UA",
+"n": "UA FOR CREATIVES",
+"d": [
+4
+],
+"t": "07:30",
+"e": "08:30",
+"z": "America/New_York",
+"p": "Zoom",
+"ph": false,
+"l": "English",
+"g": [],
+"zid": "83273694581"
+},
+{
+"f": "UA",
 "n": "UA Francophone - SGA",
 "d": [
 2,
@@ -11738,6 +11802,38 @@
 "g": [],
 "tel": "+1 667 770 1841",
 "code": "Access code 8452619#"
+},
+{
+"f": "UA",
+"n": "UA GALWAY (Republic of Ireland)",
+"d": [
+2
+],
+"t": "06:20",
+"e": "07:20",
+"z": "America/New_York",
+"p": "Zoom",
+"ph": true,
+"l": "English",
+"g": [],
+"zid": "83182816943",
+"tel": "+35312408941",
+"code": "Meeting ID 83182816943#"
+},
+{
+"f": "UA",
+"n": "UA GRATITUDE: HOPE & RECOVERY",
+"d": [
+0
+],
+"t": "13:00",
+"e": "14:00",
+"z": "America/New_York",
+"p": "Zoom",
+"ph": false,
+"l": "English",
+"g": [],
+"zid": "84078430216"
 },
 {
 "f": "UA",
@@ -11887,6 +11983,21 @@
 "l": "German",
 "g": [],
 "zid": "88452780473"
+},
+{
+"f": "UA",
+"n": "UA SAY YES! TO PROSPERITY (Hybrid / IG Zoom)",
+"d": [
+6
+],
+"t": "07:30",
+"e": "10:30",
+"z": "America/New_York",
+"p": "Zoom",
+"ph": false,
+"l": "English",
+"g": [],
+"zid": "124252573"
 },
 {
 "f": "UA",
