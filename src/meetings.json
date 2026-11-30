@@ -9440,6 +9440,24 @@
 },
 {
 "f": "UA",
+"n": "12 Steps & Science of Mind",
+"d": [
+5
+],
+"t": "15:00",
+"e": "16:00",
+"z": "America/New_York",
+"p": "Zoom",
+"ph": false,
+"l": "English",
+"g": [
+"Step Study"
+],
+"zid": "6515923019",
+"pc": "12step"
+},
+{
+"f": "UA",
 "n": "50+ UA Meeting",
 "d": [
 4
@@ -9567,6 +9585,23 @@
 "l": "English",
 "g": [],
 "irr": 1
+},
+{
+"f": "UA",
+"n": "Artists' Meeting",
+"d": [
+0,
+6
+],
+"t": "17:00",
+"e": "18:15",
+"z": "America/New_York",
+"p": "Phone",
+"ph": true,
+"l": "English",
+"g": [],
+"tel": "+1 425 436 6310",
+"code": "Access code 826819#"
 },
 {
 "f": "UA",
@@ -10601,7 +10636,7 @@
 "f": "UA",
 "n": "Neurodiversity and UA",
 "d": [
-6
+2
 ],
 "t": "22:00",
 "e": "23:00",
@@ -10618,7 +10653,7 @@
 "f": "UA",
 "n": "Neurodiversity and UA",
 "d": [
-2
+6
 ],
 "t": "22:00",
 "e": "23:00",
@@ -11125,6 +11160,21 @@
 },
 {
 "f": "UA",
+"n": "Saturday Morning Hitting Bottom In UA",
+"d": [
+6
+],
+"t": "08:30",
+"e": "09:30",
+"z": "America/New_York",
+"p": "Zoom",
+"ph": false,
+"l": "English",
+"g": [],
+"zid": "4561694767"
+},
+{
+"f": "UA",
 "n": "Saturday-LGBTQ2SIA+ UA Rainbow Recovery",
 "d": [
 6
@@ -11579,6 +11629,24 @@
 "l": "English",
 "g": [],
 "note": "Email or contact the group for the link (details on UA's calendar)."
+},
+{
+"f": "UA",
+"n": "Together We Can!",
+"d": [
+1,
+2,
+3,
+4
+],
+"t": "07:15",
+"e": "07:45",
+"z": "America/New_York",
+"p": "Zoom",
+"ph": false,
+"l": "English",
+"g": [],
+"zid": "86259656660"
 },
 {
 "f": "UA",
@@ -12200,6 +12268,25 @@
 },
 {
 "f": "UA",
+"n": "Upper West Side Visions",
+"d": [
+3
+],
+"t": "18:00",
+"e": "19:00",
+"z": "America/New_York",
+"p": "Zoom",
+"ph": true,
+"l": "English",
+"g": [
+"Visions"
+],
+"pc": "011011",
+"tel": "+1 929 436 2866",
+"code": "Access code 353608592"
+},
+{
+"f": "UA",
 "n": "Virtual desde México",
 "d": [
 0,
@@ -12345,24 +12432,6 @@
 "zid": "86257943044",
 "tel": "+1 689 278 1000",
 "code": "Meeting ID 86257943044#"
-},
-{
-"f": "UA",
-"n": "Yes We Can!",
-"d": [
-1,
-2,
-3,
-4
-],
-"t": "07:15",
-"e": "07:55",
-"z": "America/New_York",
-"p": "Zoom",
-"ph": false,
-"l": "English",
-"g": [],
-"zid": "82506459634"
 },
 {
 "f": "WA",
