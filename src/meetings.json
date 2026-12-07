@@ -9556,6 +9556,24 @@
 },
 {
 "f": "UA",
+"n": "A Newfound Hope UA",
+"d": [
+6
+],
+"t": "15:30",
+"e": "16:30",
+"z": "America/New_York",
+"p": "Zoom",
+"ph": true,
+"l": "English",
+"g": [],
+"irr": 1,
+"zid": "72078981638",
+"tel": "+1 253 215 8782",
+"code": "Meeting ID 72078981638#"
+},
+{
+"f": "UA",
 "n": "Actioning Recovery Group",
 "d": [
 6
@@ -9932,6 +9950,23 @@
 "Step Study"
 ],
 "note": "Email or contact the group for the link (details on UA's calendar)."
+},
+{
+"f": "UA",
+"n": "BORN RICH: FROM TRUST FUND TO TRUST GOD",
+"d": [
+3
+],
+"t": "10:00",
+"e": "11:00",
+"z": "America/New_York",
+"p": "Zoom",
+"ph": true,
+"l": "English",
+"g": [],
+"zid": "86201897296",
+"tel": "+1 689 278 1000",
+"code": "Meeting ID 86201897296#"
 },
 {
 "f": "UA",
@@ -10636,7 +10671,7 @@
 "f": "UA",
 "n": "Neurodiversity and UA",
 "d": [
-2
+6
 ],
 "t": "22:00",
 "e": "23:00",
@@ -10653,7 +10688,7 @@
 "f": "UA",
 "n": "Neurodiversity and UA",
 "d": [
-6
+2
 ],
 "t": "22:00",
 "e": "23:00",
@@ -10670,8 +10705,7 @@
 "f": "UA",
 "n": "New York City UA (on Zoom)",
 "d": [
-0,
-5
+0
 ],
 "t": "11:00",
 "e": "12:15",
@@ -11551,10 +11585,10 @@
 "f": "UA",
 "n": "Thriving Therapists and Healers",
 "d": [
-3
+4
 ],
-"t": "20:00",
-"e": "21:00",
+"t": "08:30",
+"e": "09:30",
 "z": "America/New_York",
 "p": "Phone",
 "ph": true,
@@ -13368,7 +13402,7 @@
 ],
 "t": "07:30",
 "e": "08:30",
-"z": "Australia/Sydney",
+"z": "Australia/Canberra",
 "p": "Video",
 "ph": false,
 "l": "English",
@@ -13420,8 +13454,8 @@
 "d": [
 2
 ],
-"t": "17:30",
-"e": "18:30",
+"t": "19:00",
+"e": "20:00",
 "z": "Europe/Stockholm",
 "p": "Video",
 "ph": false,
@@ -13505,24 +13539,6 @@
 "pc": "126250",
 "tel": "+61280156011",
 "code": "Meeting ID 81080487160#, passcode 126250#"
-},
-{
-"f": "WA",
-"n": "The Hague, Netherlands",
-"d": [
-0
-],
-"t": "11:00",
-"e": "12:00",
-"z": "Europe/Amsterdam",
-"p": "Zoom",
-"ph": false,
-"l": "English",
-"g": [
-"Literature"
-],
-"s": "a047000000AccT2AAJ",
-"note": "Email or contact the group for the link (details on WA's listing)."
 },
 {
 "f": "WA",
@@ -13780,7 +13796,8 @@
 "g": [
 "Business"
 ],
-"s": "a043n00000nYCK6AAO"
+"s": "a043n00000nYCK6AAO",
+"pc": "423551"
 },
 {
 "f": "WA",
@@ -14113,6 +14130,25 @@
 "pc": "Serenity",
 "tel": "+61370182005",
 "code": "Meeting ID 82031286976#, passcode Serenity#"
+},
+{
+"f": "WA",
+"n": "WA The Netherlands",
+"d": [
+0
+],
+"t": "11:00",
+"e": "12:00",
+"z": "Europe/Amsterdam",
+"p": "Zoom",
+"ph": false,
+"l": "English",
+"g": [
+"Literature"
+],
+"s": "a047000000AccT2AAJ",
+"zid": "83570614191",
+"pc": "serenity"
 },
 {
 "f": "WA",
