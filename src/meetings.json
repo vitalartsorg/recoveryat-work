@@ -9811,7 +9811,8 @@
 "n": "Beyond 6 Figures",
 "d": [
 1,
-3
+3,
+5
 ],
 "t": "07:00",
 "e": "08:00",
@@ -11206,6 +11207,23 @@
 "l": "English",
 "g": [],
 "zid": "4561694767"
+},
+{
+"f": "UA",
+"n": "Saturday Speaking of Prosperity",
+"d": [
+6
+],
+"t": "14:00",
+"e": "15:00",
+"z": "America/New_York",
+"p": "Zoom",
+"ph": true,
+"l": "English",
+"g": [],
+"zid": "84794888263",
+"tel": "+1 689 278 1000",
+"code": "Meeting ID 84794888263#"
 },
 {
 "f": "UA",
