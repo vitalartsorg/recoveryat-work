@@ -10009,6 +10009,22 @@
 },
 {
 "f": "UA",
+"n": "Clarity Workshop",
+"d": [
+6
+],
+"t": "10:30",
+"e": "11:30",
+"z": "America/New_York",
+"p": "Phone",
+"ph": true,
+"l": "English",
+"g": [],
+"tel": "+1 978 990 5000",
+"code": "Access code 189118#"
+},
+{
+"f": "UA",
 "n": "Daily Step & Tools",
 "d": [
 0,
@@ -10672,7 +10688,7 @@
 "f": "UA",
 "n": "Neurodiversity and UA",
 "d": [
-6
+2
 ],
 "t": "22:00",
 "e": "23:00",
@@ -10689,7 +10705,7 @@
 "f": "UA",
 "n": "Neurodiversity and UA",
 "d": [
-2
+6
 ],
 "t": "22:00",
 "e": "23:00",
@@ -11764,6 +11780,24 @@
 "l": "English",
 "g": [],
 "zid": "82467330602"
+},
+{
+"f": "UA",
+"n": "UA Beyond 6 Figures Meeting",
+"d": [
+0
+],
+"t": "21:00",
+"e": "22:00",
+"z": "America/New_York",
+"p": "Zoom",
+"ph": true,
+"l": "English",
+"g": [],
+"zid": "89706829747",
+"pc": "383668",
+"tel": "+1 689 278 1000",
+"code": "Meeting ID 89706829747#, passcode 383668#"
 },
 {
 "f": "UA",
